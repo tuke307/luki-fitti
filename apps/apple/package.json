@@ -20,7 +20,7 @@
   "type": "module",
   "devDependencies": {
     "@luki-fitti/common": "*",
-    "tsx": "4.23.15",
-    "prettier": "^3.10.2"
+    "tsx": "4.23.16",
+    "prettier": "^3.10.3"
   }
 }
