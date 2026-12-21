@@ -1577,6 +1577,11 @@
   resolved "https://registry.yarnpkg.com/@fumari/json-schema-ts/-/json-schema-ts-1.0.2.tgz#74e3cd85934cdf7da179ac1136667673e8debec6"
   integrity sha512-1NHGl8Oqg50mhpWMvbhqnwFRLBugkGCRubLSH/TrAzTAS99x4z0xFgOVcbJne+yfaZv94ZNdmRWobDvUiZswPg==
 
+"@fumari/oxc-wasm@^0.1.0":
+  version "0.1.0"
+  resolved "https://registry.yarnpkg.com/@fumari/oxc-wasm/-/oxc-wasm-0.1.0.tgz#b4dcf484720c93aa528dce26c8a9b0657b48410e"
+  integrity sha512-ypWHoj4HlBPUtWHVbNTGJq05ttLuVhDg2CXOu3qeO7KLzFJLvbK6PLFrdvWdk7n0LO9cL50U7hd6gIGmbx0klg==
+
 "@fumari/stf@^1.1.2":
   version "1.1.2"
   resolved "https://registry.yarnpkg.com/@fumari/stf/-/stf-1.1.2.tgz#027c12d2b414c2f0cf24841671f4719f73f5223a"
@@ -6023,71 +6028,6 @@
   dependencies:
     arch "^3.0.0"
 
-"@yuku-core/binding-android-arm64@0.19.0":
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/@yuku-core/binding-android-arm64/-/binding-android-arm64-0.19.0.tgz#f55c4f4592135c41db7194fb36e431be67453ce7"
-  integrity sha512-wdL2XmTiZixAOaHk9Z0JJZ8u9Qm8d333Zjpc6gaxXFX+UR5BlsfxZ7a2+2Rm71pamppsPYGUGFq2oVLbh6DISw==
-
-"@yuku-core/binding-darwin-arm64@0.19.0":
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/@yuku-core/binding-darwin-arm64/-/binding-darwin-arm64-0.19.0.tgz#9824a35228d823f7ed583b597514d8c3186da98e"
-  integrity sha512-7sNJa6XJhyetnTy64jw3NEi4YgUcezHk1G5GH9FSvXAuC8wIlbaOwT9lgq5qo5sspjrZJQlBR1TWflP49uRpMw==
-
-"@yuku-core/binding-darwin-x64@0.19.0":
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/@yuku-core/binding-darwin-x64/-/binding-darwin-x64-0.19.0.tgz#fb64b33004c126caa6272d5a850cb06ab9f4aeb6"
-  integrity sha512-pTC7dYEc59isdyizc3nsuyFNBu2LU5wMYZ1be6UMr59PY/AJNtO1aBLWV0MgL/z7C1nv/2sX4TNjGgKLoeevJw==
-
-"@yuku-core/binding-freebsd-x64@0.19.0":
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/@yuku-core/binding-freebsd-x64/-/binding-freebsd-x64-0.19.0.tgz#1937ac117ea80be0b2cc61737e2ae8e242dfc3ab"
-  integrity sha512-xrZjF6XOEwyLOiDIfrwDdRCS6ghxcJeirNC1KivQhVcUwlRonaU79S3/Uiyx3lBylPnT8qKJ3/aMT+H52nGTJQ==
-
-"@yuku-core/binding-linux-arm-gnu@0.19.0":
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/@yuku-core/binding-linux-arm-gnu/-/binding-linux-arm-gnu-0.19.0.tgz#88bd991c9d234dd5f45cc677a47d5a426fe1ccf2"
-  integrity sha512-0OyIH53C0I1CbADHn9FSdCfX5qbpeLwJhmOVhonFJNYheybOnkSJ50qGMfTJIb8y5zrwqvLs7FVBvz6Fk8maZg==
-
-"@yuku-core/binding-linux-arm-musl@0.19.0":
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/@yuku-core/binding-linux-arm-musl/-/binding-linux-arm-musl-0.19.0.tgz#8958a9d5d5465cc13d67db41f6f4b9aeaa11e3d6"
-  integrity sha512-z/iPfkCOCSXE34VXNt0uP1ORSW+4mEa9b5CiJcWZeqZH08g49bFU/jRM2T04f+Wpw5mJ6HIzNBiojxeAbrHjeg==
-
-"@yuku-core/binding-linux-arm64-gnu@0.19.0":
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/@yuku-core/binding-linux-arm64-gnu/-/binding-linux-arm64-gnu-0.19.0.tgz#53e5322597b4d4c2fdb1626f3327610a410c83be"
-  integrity sha512-jLNTi+gzaRwBJ+gwhCJ+rDb5dmx/8hEBx93UWd7hjMSqPTL1D1wvVSvXVAldV5kALvju7b0/m51EHEhs4+I1fA==
-
-"@yuku-core/binding-linux-arm64-musl@0.19.0":
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/@yuku-core/binding-linux-arm64-musl/-/binding-linux-arm64-musl-0.19.0.tgz#22ffe65fe74b0519c93a166b306aafc861e2e717"
-  integrity sha512-YwyPIdW/rN2Fmv0MTFWi47FaB3F9g+2b+sJISyAw83Yd60RWH4T3Nx6XkAHHVN+uKJNBAd6So7/BVihSiFYvuQ==
-
-"@yuku-core/binding-linux-x64-gnu@0.19.0":
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/@yuku-core/binding-linux-x64-gnu/-/binding-linux-x64-gnu-0.19.0.tgz#1971fb98184182772db65d1bd6514997d5e87276"
-  integrity sha512-/vskaAXVX3ESR43FiTdfiYS7z1b9uoQJwVQ/0RgUHgN2sWoAyCZs+aX4CgU7eKGIHTVfp9VFwv+c+2XchYiEtQ==
-
-"@yuku-core/binding-linux-x64-musl@0.19.0":
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/@yuku-core/binding-linux-x64-musl/-/binding-linux-x64-musl-0.19.0.tgz#80a9e6e011c6f1bc2558142b0868b20dcc95bdb9"
-  integrity sha512-FuXL5igeSKib9Rye02TdH+D6SQezTyGxIATMu1Qsn/QywrzwpGl35OLpS2C1x5vpGLeVE2XgiLd5mVPFHmIglQ==
-
-"@yuku-core/binding-win32-arm64@0.19.0":
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/@yuku-core/binding-win32-arm64/-/binding-win32-arm64-0.19.0.tgz#60b8d0773c0cac1ed73dd07040beb1dc95df7a06"
-  integrity sha512-YuJAe7zEKT1Xa7LuHlhGJpPnYQeVtvo0rZvNjJRqkH0hQGOw4C8QeP30Tg5VKGzZfo2x8CjhjEhKt4TmLwfmdg==
-
-"@yuku-core/binding-win32-x64@0.19.0":
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/@yuku-core/binding-win32-x64/-/binding-win32-x64-0.19.0.tgz#7fe519b40170d96f27e108eb504bcdfc88fbe640"
-  integrity sha512-o8iY/mXwlRkedp0LNTr4+TEfXTPQwoNZmv6k+1WIAd1ZXEn8xJJTBCtB0osaVvdZo/x/cNmV16UrWrrGpM5Mvw==
-
-"@yuku-toolchain/types@^0.19.0":
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/@yuku-toolchain/types/-/types-0.19.0.tgz#dd4971a09303acdda38aadd5265f40d697735805"
-  integrity sha512-tFkNbsP4WXX9UMUC5syJGdK9dPMLK0PPaIuXCcCYH75sZ8MrebfBZ2XvCILRTw8AgLivSSCfDa4R67iYBDa4Kg==
-
 abbrev@^5.0.0:
   version "5.0.0"
   resolved "https://registry.yarnpkg.com/abbrev/-/abbrev-5.0.0.tgz#bab70805adca6637a33eeecdb8b7b5474d6d6425"
@@ -8508,7 +8448,7 @@ esast-util-from-js@^2.0.0:
     esast-util-from-estree "^2.0.0"
     vfile-message "^4.0.0"
 
-esbuild@^0.28.2, esbuild@~0.28.0:
+esbuild@~0.28.0:
   version "0.28.2"
   resolved "https://registry.yarnpkg.com/esbuild/-/esbuild-0.28.2.tgz#0f43bd1bad955b72d24e2261e3abe5957ccf0816"
   integrity sha512-HKVLS8dvII+xoKW9kmqxbRKrnWEXfJJr/FZhhJmiqIB0e053QNYFqOBouTMO/k5sID4MvCiUCvv8b9M4h32wIA==
@@ -8808,7 +8748,7 @@ estree-util-attach-comments@^3.0.0:
   dependencies:
     "@types/estree" "^1.0.0"
 
-estree-util-build-jsx@^3.0.0:
+estree-util-build-jsx@^3.0.0, estree-util-build-jsx@^3.0.1:
   version "3.0.1"
   resolved "https://registry.yarnpkg.com/estree-util-build-jsx/-/estree-util-build-jsx-3.0.1.tgz#b6d0bced1dcc4f06f25cf0ceda2b2dcaf98168f1"
   integrity sha512-8U5eiL6BTrPxp/CHbs2yMgP8ftMhR5ww1eIKoWRMlqvltHF8fZn5LRDvTKuxD3DUn+shRbLGqXemcP51oFCsGQ==
@@ -9301,32 +9241,24 @@ fumadocs-core@16.20.0:
     yaml "^2.9.1"
     zbsearch "^4.0.4"
 
-fumadocs-mdx@15.6.3:
-  version "15.6.3"
-  resolved "https://registry.yarnpkg.com/fumadocs-mdx/-/fumadocs-mdx-15.6.3.tgz#7266ea510c719d75b38f59aad8d51669794507fb"
-  integrity sha512-MPuuZNfczeuYON3g+gWQB+jtD4gGIx0hEikYVDAb/GL/JO6SFyCBH6xASg0OuWrcLyLrhqaei65HXBZQMQCTRw==
+fumadocs-mdx@16.1.2:
+  version "16.1.2"
+  resolved "https://registry.yarnpkg.com/fumadocs-mdx/-/fumadocs-mdx-16.1.2.tgz#7b2a19be9dba2115b12172ff687259e3c388e534"
+  integrity sha512-gwDKYNTc7Z3PjOtCLUKFTZj2tJNHX4TpcXYzMH8xud19gPyoAfx2OQS8FJIQFzqFhU3rgQJSyseFEWKMVajnSQ==
   dependencies:
+    "@fumari/oxc-wasm" "^0.1.0"
     "@mdx-js/mdx" "^3.1.1"
     "@standard-schema/spec" "^1.1.0"
-    acorn "^8.19.0"
-    acorn-jsx "^5.3.2"
-    chokidar "^6.0.0"
-    esbuild "^0.28.2"
+    estree-util-build-jsx "^3.0.1"
+    estree-util-to-js "^2.0.0"
     estree-util-value-to-estree "^3.5.0"
-    github-slugger "^2.0.0"
     magic-string "^1.4.5"
-    mdast-util-from-markdown "^2.1.0"
-    mdast-util-mdx "^3.0.0"
-    micromark-extension-mdxjs-esm "^3.0.0"
-    picocolors "^1.1.1"
     picomatch "^4.0.7"
-    tinyexec "^1.3.1"
+    tinyexec "^1.4.0"
     tinyglobby "^0.2.17"
     unified "^11.0.5"
-    unist-util-remove-position "^5.0.0"
     vfile "^6.0.3"
     yaml "^2.9.1"
-    yuku-analyzer "^0.19.0"
     zod "^4.6.7"
 
 fumadocs-openapi@12.6.12:
@@ -11131,7 +11063,7 @@ mdast-util-find-and-replace@^3.0.0:
     unist-util-is "^6.0.0"
     unist-util-visit-parents "^6.0.0"
 
-mdast-util-from-markdown@^2.0.0, mdast-util-from-markdown@^2.1.0:
+mdast-util-from-markdown@^2.0.0:
   version "2.1.0"
   resolved "https://registry.yarnpkg.com/mdast-util-from-markdown/-/mdast-util-from-markdown-2.1.0.tgz#a92a9130c95e0e137e7cffaf85588a7da9e4bda6"
   integrity sha512-KRLgmPaP2H1ul2bpoJkOS+9pAcDAAj9Nu1mqLnh8NLeJG5tlvj42TH80PIGBpROWlRXLk0lDrWNuZCFy/tsB4A==
@@ -15288,14 +15220,6 @@ unist-util-position@^5.0.0:
   dependencies:
     "@types/unist" "^3.0.0"
 
-unist-util-remove-position@^5.0.0:
-  version "5.0.0"
-  resolved "https://registry.yarnpkg.com/unist-util-remove-position/-/unist-util-remove-position-5.0.0.tgz#fea68a25658409c9460408bc6b4991b965b52163"
-  integrity sha512-Hp5Kh3wLxv0PHj9m2yZhhLt58KzPtEYKQQ4yxfYFEO7EvHwzyDYnduhHnY1mDxoqr7VUwVuHXk9RXKIiYS1N8Q==
-  dependencies:
-    "@types/unist" "^3.0.0"
-    unist-util-visit "^5.0.0"
-
 unist-util-stringify-position@^4.0.0:
   version "4.0.0"
   resolved "https://registry.yarnpkg.com/unist-util-stringify-position/-/unist-util-stringify-position-4.0.0.tgz#449c6e21a880e0855bf5aabadeb3a740314abac2"
@@ -15825,42 +15749,6 @@ yoctocolors@^2.1.1:
   version "2.1.2"
   resolved "https://registry.yarnpkg.com/yoctocolors/-/yoctocolors-2.1.2.tgz#d795f54d173494e7d8db93150cec0ed7f678c83a"
   integrity sha512-CzhO+pFNo8ajLM2d2IW/R93ipy99LWjtwblvC1RsoSUMZgyLbYFr221TnSNT7GjGdYui6P459mw9JH/g/zW2ug==
-
-yuku-analyzer@^0.19.0:
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/yuku-analyzer/-/yuku-analyzer-0.19.0.tgz#923870599b721696546ba2d20aac6a347fc34a79"
-  integrity sha512-Iu7DV5cWOQ3ERSA7oBquz/RT5IEGsUyUeCivYs9lQaZ4nSjM31yD17mH616JKcTyVoVWYivsFZ+twT3UyBosTA==
-  dependencies:
-    "@yuku-toolchain/types" "^0.19.0"
-    yuku-ast "^0.19.0"
-    yuku-core "0.19.0"
-
-yuku-ast@^0.19.0:
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/yuku-ast/-/yuku-ast-0.19.0.tgz#217a43ae22abf69a12594a6e3c2594dbd1bb5f85"
-  integrity sha512-PyCsiScaelhxBGzL8dyeJkLqvRZycoh78R31Vrt/WqYrm0hMFoKwIw/X7Dx5mBKLWAMlV9I9HEyBOHnj2gZVyw==
-  dependencies:
-    "@yuku-toolchain/types" "^0.19.0"
-
-yuku-core@0.19.0:
-  version "0.19.0"
-  resolved "https://registry.yarnpkg.com/yuku-core/-/yuku-core-0.19.0.tgz#d9f38b929a0a00949b79caa6e2f9ee8983cede3d"
-  integrity sha512-kYK9e1XdfirNhkipzW0wmMcSWcVF/CWnuugodfVYRCUwvoBefweL9HzB96OiKEhsx78V5WbUxbJqlizMX869Qg==
-  dependencies:
-    "@yuku-toolchain/types" "^0.19.0"
-  optionalDependencies:
-    "@yuku-core/binding-android-arm64" "0.19.0"
-    "@yuku-core/binding-darwin-arm64" "0.19.0"
-    "@yuku-core/binding-darwin-x64" "0.19.0"
-    "@yuku-core/binding-freebsd-x64" "0.19.0"
-    "@yuku-core/binding-linux-arm-gnu" "0.19.0"
-    "@yuku-core/binding-linux-arm-musl" "0.19.0"
-    "@yuku-core/binding-linux-arm64-gnu" "0.19.0"
-    "@yuku-core/binding-linux-arm64-musl" "0.19.0"
-    "@yuku-core/binding-linux-x64-gnu" "0.19.0"
-    "@yuku-core/binding-linux-x64-musl" "0.19.0"
-    "@yuku-core/binding-win32-arm64" "0.19.0"
-    "@yuku-core/binding-win32-x64" "0.19.0"
 
 zbsearch@^4.0.4:
   version "4.0.4"
