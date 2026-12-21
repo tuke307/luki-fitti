@@ -42,7 +42,7 @@
     "embla-carousel": "^8.6.0",
     "embla-carousel-auto-scroll": "^8.6.0",
     "embla-carousel-autoplay": "^8.6.0",
-    "framer-motion": "^14.10.1",
+    "framer-motion": "^15.0.2",
     "fumadocs-core": "16.20.0",
     "fumadocs-mdx": "15.6.3",
     "fumadocs-openapi": "12.6.12",
