@@ -38,13 +38,13 @@
     "@luki-fitti/logger": "*",
     "@luki-fitti/typescript-config": "*",
     "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "dotenv-cli": "^11.1.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "ts-node": "^10.9.2",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3"
   }
 }
